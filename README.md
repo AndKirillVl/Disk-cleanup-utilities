@@ -191,7 +191,7 @@ fsutil behavior set disablelastaccess 0
 Лицензия проекта пока не указана. Замените этот раздел и бейдж `license-placeholder` на фактическую лицензию репозитория, например MIT, Apache-2.0 или GPL-3.0, после принятия решения владельцем проекта.
 
 ```text
-Copyright (c) YEAR AUTHOR
+Copyright (c) AndKirillVL 2026
 
 Лицензия: TODO
 ```
