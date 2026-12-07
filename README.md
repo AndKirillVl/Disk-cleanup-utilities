@@ -1,9 +1,4 @@
-(https://github.com/user-attachments/files/36007313/README.md)# Find Old Files
 
-[![Платформа](https://img.shields.io/badge/platform-Windows-0078D6)](https://www.microsoft.com/windows)
-[![Python](https://img.shields.io/badge/python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Зависимости](https://img.shields.io/badge/dependencies-standard%20library-2ea44f)](#требования)
-[![Лицензия](https://img.shields.io/badge/license-placeholder-lightgrey)](#лицензия)
 
 **Find Old Files** — настольная Windows-программа с графическим интерфейсом для поиска файлов, к которым давно не обращались, анализа занимаемого места и удаления выбранных данных.
 
