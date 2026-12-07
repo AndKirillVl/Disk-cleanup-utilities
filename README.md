@@ -51,7 +51,7 @@
 Склонируйте репозиторий или скачайте файлы проекта:
 
 ```powershell
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/AndKirillVl/Disk-cleanup-utilities
 cd REPOSITORY
 ```
 
